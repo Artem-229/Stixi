@@ -114,7 +114,12 @@ document.getElementById("login-form").addEventListener("submit", async (e) => {
     document.getElementById("personal-info").style.display = "none"
     document.getElementById("personal-page").style.display = "block"
 
+    document.getElementById("user-email").innerText = result.email
+    document.getElementById("user-role").innerText = result.role
+
+
   } else {
-    
+    alert(result.message)
   }
 })
+
